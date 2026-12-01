@@ -13,6 +13,8 @@ export const ACADEMY_CONFIG = {
     { number: '923206085271', display: '+92 320 608 5271', raw: '03206085271' },
   ],
   email: import.meta.env.VITE_ACADEMY_EMAIL || 'noorquranlearningacademy@gmail.com',
+  facebookUrl: 'https://www.facebook.com/people/Noor-Quran-learning-academy/61597041723293/',
+  instagramUrl: 'https://www.instagram.com/noor_quran_learning_academy/',
   provisionalLocation: {
     en: 'Sialkot, Pakistan (Please confirm location before launch)',
     ur: 'سیالکوٹ، پاکستان (براہِ کرم لانچ سے پہلے مقام کی تصدیق کریں)',
